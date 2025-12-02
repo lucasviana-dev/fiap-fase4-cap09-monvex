@@ -1,0 +1,243 @@
+body {
+    background: #0d0d0d;
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+}
+
+.page-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.section-box {
+    background: #111;
+    border-radius: 15px;
+    border: 1px solid #1f1f1f;
+    box-shadow: 0 0 10px #00eaff44;
+}
+
+.form-control,
+.input-group-text {
+    background: #1a1a1a !important;
+    border: 1px solid #00eaff;
+    border-radius: 50px;
+    color: #fff;
+    padding: 0.8rem 1.2rem;
+}
+
+.neon-btn {
+    background: #00bfff;
+    border-radius: 10px;
+    padding: 0.9rem;
+    color: #000;
+    font-weight: 700;
+    text-transform: uppercase;
+    box-shadow: 0 0 12px #00bfff;
+    transition: 0.3s;
+}
+
+.neon-btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 0 25px #00bfff, 0 0 15px #00bfff;
+}
+
+.summary-card {
+    background: #111;
+    border-radius: 15px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    box-shadow: 0 0 15px #00eaff22;
+    transition: 0.25s ease-in-out;
+}
+
+.summary-card h4 {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.summary-icon {
+    width: 4rem;
+    height: 4rem;
+    margin: 0 auto 1rem auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    transition: 0.3s ease-in-out;
+}
+
+.summary-icon:hover {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 10px currentColor);
+}
+
+.summary-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(0, 238, 255, 0.4);
+    cursor: pointer;
+}
+
+.summary-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.neon-green {
+    color: #39ff14 !important;
+}
+
+.neon-blue {
+    color: #00eaff !important;
+}
+
+.neon-green-glow {
+    background: #39ff14;
+    box-shadow: 0 0 25px #39ff14aa;
+}
+
+.neon-blue-glow {
+    background: #00eaff;
+    box-shadow: 0 0 25px #00eaffaa;
+}
+
+.invest-card {
+    background: #111;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.invest-card i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    transition: 0.3s ease-in-out;
+}
+
+.invest-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(0, 238, 255, 0.4);
+    cursor: pointer;
+}
+
+.invest-card:hover i {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 10px currentColor);
+}
+
+.invest-card:hover p {
+    color: #00eaff;
+}
+
+.neon-blue-border {
+    border: 2px solid #00eaff;
+    box-shadow: 0 0 12px #00eaff55;
+}
+
+.neon-green-border {
+    border: 2px solid #39ff14;
+    box-shadow: 0 0 12px #39ff1455;
+}
+
+.history-card {
+    padding: 1.5rem;
+    background: #111;
+    border-radius: 12px;
+    margin-bottom: 1.4rem;
+    border: 1px solid #1f1f1f;
+    transition: 0.25s ease-in-out;
+}
+
+.history-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(0, 238, 255, 0.4);
+    cursor: pointer;
+}
+
+.history-sub {
+    font-size: 0.75rem;
+    color: #999;
+    margin-bottom: 1rem;
+}
+
+.positive {
+    color: #39ff14;
+    font-weight: 700;
+}
+
+.negative {
+    color: #ff4d4d;
+    font-weight: 700;
+}
+
+.history-card:hover .positive {
+    text-shadow: 0 0 10px #39ff14;
+}
+
+.history-card:hover .negative {
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+.graph-box {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    gap: 10px;
+    font-size: 1.2rem;
+    transition: 0.25s ease-in-out;
+}
+
+.graph-box:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(0, 238, 255, 0.4);
+}
+
+.graph-box i:hover {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 10px currentColor);
+}
+
+.menu-bar {
+    background: #111;
+    border-top: 1px solid #00eaff;
+    box-shadow: 0 -5px 10px #00eaff55;
+}
+
+.nav-link {
+    font-size: 0.6rem;
+    color: #fff !important;
+    opacity: 0.8;
+    transition: 0.2s;
+}
+
+.nav-link i {
+    font-size: 1.3rem;
+    color: #00eaff !important;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    opacity: 1 !important;
+}
+
+.nav-link:hover i {
+    transform: translateY(-2px);
+    filter: drop-shadow(0 0 6px #00eaff);
+}
+
+.nav-link.active {
+    opacity: 1;
+    color: #39ff14 !important;
+}
